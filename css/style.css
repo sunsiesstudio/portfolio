@@ -452,3 +452,11 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 .to-top:hover { box-shadow: 0 0 36px 12px rgba(255,196,60,.55), 0 6px 16px rgba(42,49,50,.12); }
 .to-top:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 @media (max-width: 760px) { .to-top { right: 16px; bottom: 16px; width: 48px; height: 48px; } }
+
+/* Tighter rhythm between sections */
+section { padding: 96px 0; }
+#archive { padding-bottom: 48px; }
+@media (max-width: 760px) {
+  section { padding: 64px 0; }
+  #archive { padding-top: 32px; padding-bottom: 24px; }
+}
