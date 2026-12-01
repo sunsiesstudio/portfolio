@@ -398,26 +398,5 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 .sun-hero .hero-inner { margin-top: 56px; }
 @media (max-width: 760px) { .sun-hero .hero-inner { margin-top: 44px; } }
 .sun-hero { padding-top: 32px; }
-
-/* Contact: a tiny sun with one orbiting planet above the title */
-.contact { position: relative; isolation: isolate; padding-top: 168px; }
-.contact > * { position: relative; z-index: 2; }
-.contact::before {
-  content: ""; position: absolute; z-index: 1; left: 50%; top: 66px;
-  width: 30px; height: 30px; border-radius: 50%; transform: translateX(-50%);
-  background: radial-gradient(circle at 40% 35%, #FFFCEB 0%, #FFCB3D 55%, #F39A17 100%);
-  box-shadow: 0 0 28px 8px rgba(255,196,60,.45);
-}
-.contact::after {
-  content: ""; position: absolute; z-index: 1; left: 50%; top: 36px; margin-left: -45px;
-  width: 90px; height: 90px; border-radius: 50%;
-  background:
-    radial-gradient(circle at 50% 5px, var(--orange) 0 3.5px, transparent 4.5px),
-    radial-gradient(circle closest-side, transparent calc(100% - 5.6px), rgba(42,49,50,.16) calc(100% - 5px), transparent calc(100% - 4.4px));
-  animation: contact-orbit 14s linear infinite;
-}
-@keyframes contact-orbit { to { transform: rotate(360deg); } }
-@media (max-width: 760px) { .contact { padding-top: 150px; } .contact::before { top: 56px; } .contact::after { top: 26px; } }
-@media (prefers-reduced-motion: reduce) { .contact::after { animation: none; } }
 #services .section-head { margin-bottom: 36px; }
 @media (max-width: 760px) { #services .section-head { margin-bottom: 28px; } }
