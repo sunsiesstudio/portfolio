@@ -438,21 +438,6 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 }
 @media (max-width: 760px) { .about > div:first-child { gap: 16px; } .about-photo { width: 76px; height: 76px; border-width: 3px; } }
 
-/* Back to top sun */
-.to-top {
-  position: fixed; right: 24px; bottom: 24px; z-index: 50;
-  width: 52px; height: 52px; border: 0; border-radius: 50%; cursor: pointer;
-  display: flex; align-items: center; justify-content: center; color: rgba(120,60,0,.75);
-  background: radial-gradient(circle at 40% 35%, #FFFCEB 0%, #FFCB3D 55%, #F39A17 100%);
-  box-shadow: 0 0 24px 6px rgba(255,196,60,.45), 0 6px 16px rgba(42,49,50,.12);
-  opacity: 0; transform: translateY(16px) scale(.8); pointer-events: none;
-  transition: opacity .35s ease, transform .35s ease, box-shadow .3s ease;
-}
-.to-top.show { opacity: 1; transform: none; pointer-events: auto; }
-.to-top:hover { box-shadow: 0 0 36px 12px rgba(255,196,60,.55), 0 6px 16px rgba(42,49,50,.12); }
-.to-top:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-@media (max-width: 760px) { .to-top { right: 16px; bottom: 16px; width: 48px; height: 48px; } }
-
 /* Tighter rhythm between sections */
 section { padding: 96px 0; }
 #archive { padding-bottom: 48px; }
