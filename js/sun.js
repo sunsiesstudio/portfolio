@@ -51,6 +51,18 @@
     my = clamp((e.beta - 45) / 60);
     schedule();
   });
+  // In-page links: one smooth scroll, no second jump from the browser re-anchoring
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var target = id && document.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    var top = target.getBoundingClientRect().top + window.pageYOffset;
+    window.scrollTo({ top: top, behavior: 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', '#' + id);
+  });
   tick();
   paint();
   setInterval(tick, 30000);
