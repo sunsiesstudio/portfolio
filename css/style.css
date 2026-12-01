@@ -400,3 +400,5 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 .sun-hero { padding-top: 32px; }
 #services .section-head { margin-bottom: 36px; }
 @media (max-width: 760px) { #services .section-head { margin-bottom: 28px; } }
+.contact { padding-top: 88px; padding-bottom: 88px; }
+@media (max-width: 760px) { .contact { padding-top: 52px; padding-bottom: 52px; } }
