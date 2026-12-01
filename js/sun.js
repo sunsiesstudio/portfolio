@@ -1,15 +1,9 @@
-// Sun hero: colour follows Barcelona's local time; light follows the cursor, a tap, or the phone's tilt.
+// Sun hero: Barcelona clock; the sun's light follows the cursor, a tap, or the phone's tilt.
 (function () {
   var hero = document.querySelector('[data-sun]');
   if (!hero) return;
   var sys = hero.querySelector('.sun-system');
   var clockEl = hero.querySelector('[data-clock]');
-  var PAL = {
-    sunrise: ['#FFF6DE', '#FFB57E', '#EE7F6B', '255,170,120'],
-    noon:    ['#FFFCEB', '#FFCB3D', '#F39A17', '255,196,60'],
-    sunset:  ['#FFEBCB', '#FF8B5C', '#D6456B', '255,120,90'],
-    night:   ['#FFFFFF', '#E7E3F7', '#A7A0D8', '167,160,216']
-  };
   var mx = 0, my = 0, boost = false, boostTimer, asked = false, frame;
 
   function bcn(opts) {
@@ -17,14 +11,6 @@
     return new Intl.DateTimeFormat('en-GB', opts).format(new Date());
   }
   function tick() {
-    var h = parseInt(bcn({ hour: 'numeric', hour12: false }), 10);
-    var phase = h >= 6 && h < 11 ? 'sunrise' : h >= 11 && h < 17 ? 'noon' : h >= 17 && h < 21 ? 'sunset' : 'night';
-    var p = PAL[phase];
-    hero.style.setProperty('--c0', p[0]);
-    hero.style.setProperty('--c1', p[1]);
-    hero.style.setProperty('--c2', p[2]);
-    hero.style.setProperty('--glow', p[3]);
-    hero.setAttribute('data-phase', phase);
     if (clockEl) clockEl.textContent = bcn({ hour: '2-digit', minute: '2-digit' });
   }
   function paint() {

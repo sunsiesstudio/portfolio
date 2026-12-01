@@ -337,13 +337,14 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
   position: absolute; left: 50%; top: 50%; width: 30%; height: 30%; border-radius: 50%;
   background: radial-gradient(circle at var(--gx) var(--gy), var(--c0) 0%, var(--c1) 45%, var(--c2) 100%);
   box-shadow: 0 0 var(--blur) var(--spread) rgba(var(--glow), var(--alpha));
+  z-index: 1;
   animation: sun-breathe 6s ease-in-out infinite;
   transition: box-shadow .6s ease;
 }
 .orbit {
   position: absolute; left: 50%; top: 50%; border-radius: 50%;
   border: 1px solid rgba(42,49,50,.13);
-  pointer-events: none;
+  pointer-events: none; z-index: 2;
   animation: sun-spin var(--d, 60s) linear infinite; animation-delay: var(--delay, 0s);
 }
 .orbit.o1 { width: 48%; height: 48%; }
@@ -367,7 +368,7 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 .sun-clock {
   position: relative; z-index: 2;
   display: inline-flex; align-items: center; gap: 8px;
-  padding: 4px 12px 4px 6px; margin-bottom: 4px;
+  padding: 4px 12px 4px 6px; margin-bottom: 32px;
   border-radius: 99px; background: rgba(255,255,255,.7); border: 1px solid var(--line);
 }
 .sun-clock .sun-dot {
@@ -396,3 +397,4 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 .hero .status::before { flex-shrink: 0; animation: status-pulse 2.4s ease-out infinite; }
 @keyframes status-pulse { 0% { box-shadow: 0 0 0 0 rgba(63,174,106,.45); } 70%, 100% { box-shadow: 0 0 0 7px rgba(63,174,106,0); } }
 @media (max-width: 760px) { .hero .status { font-size: 13px; } }
+.sun-hero .hero-inner { margin-top: 28px; }
