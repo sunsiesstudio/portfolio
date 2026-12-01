@@ -303,3 +303,59 @@ footer .lang { display: flex; justify-content: center; gap: 16px; margin-top: 14
 footer .lang a { color: var(--muted); text-decoration: none; }
 footer .lang a:hover { color: var(--ink); }
 footer .lang a.on { color: var(--orange); font-weight: 600; }
+
+/* Sun hero: the sun follows Barcelona's clock and reacts to cursor, touch and tilt */
+.sun-hero { flex-direction: column; gap: 8px; padding: 32px 0 72px; min-height: 0; }
+.sun-system {
+  position: relative;
+  width: min(74vw, 560px);
+  aspect-ratio: 1 / 1;
+  --c0: #FFFCEB; --c1: #FFCB3D; --c2: #F39A17; --glow: 255,196,60;
+  --gx: 50%; --gy: 50%; --blur: 80px; --spread: 12px; --alpha: .5;
+}
+.sun-halo {
+  position: absolute; left: 50%; top: 50%; width: 130%; height: 130%;
+  transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(var(--glow), .22) 0%, rgba(var(--glow), 0) 60%);
+  transition: background 1.2s ease;
+}
+.sun {
+  position: absolute; left: 50%; top: 50%; width: 30%; height: 30%; border-radius: 50%;
+  background: radial-gradient(circle at var(--gx) var(--gy), var(--c0) 0%, var(--c1) 45%, var(--c2) 100%);
+  box-shadow: 0 0 var(--blur) var(--spread) rgba(var(--glow), var(--alpha));
+  animation: sun-breathe 6s ease-in-out infinite;
+  transition: box-shadow .6s ease;
+}
+.orbit {
+  position: absolute; left: 50%; top: 50%; border-radius: 50%;
+  border: 1px solid rgba(42,49,50,.13);
+  animation: sun-spin var(--d, 60s) linear infinite; animation-delay: var(--delay, 0s);
+}
+.orbit.o1 { width: 48%; height: 48%; }
+.orbit.o2 { width: 68%; height: 68%; }
+.orbit.o3 { width: 84%; height: 84%; border-style: dashed; }
+.orbit.o4 { width: 100%; height: 100%; }
+.orbit.ghost { border: 0; }
+.orbit .pl-pos { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); }
+.orbit .pl { animation: sun-unspin var(--d, 60s) linear infinite; animation-delay: var(--delay, 0s); }
+.sun-system:hover .orbit, .sun-system:hover .pl { animation-play-state: paused; }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px;
+  border-radius: 99px; background: rgba(255,255,255,.8); border: 1px solid var(--line);
+  color: var(--ink); text-decoration: none; font-size: 15px; white-space: nowrap;
+  transition: transform .25s ease, background .25s ease;
+}
+.pill:hover { transform: scale(1.08); background: #fff; }
+.pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+.sun-clock { margin-top: 40px; font-size: 14px; color: var(--muted); letter-spacing: .02em; }
+@keyframes sun-spin { from { transform: translate(-50%, -50%) rotate(0deg); } to { transform: translate(-50%, -50%) rotate(360deg); } }
+@keyframes sun-unspin { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
+@keyframes sun-breathe { 0%, 100% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.04); } }
+@media (max-width: 760px) {
+  .sun-hero { padding: 48px 0 72px; }
+  .sun-system { width: 72vw; }
+  .pill { font-size: 14px; padding: 0 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orbit, .pl, .sun { animation-play-state: paused; }
+}
