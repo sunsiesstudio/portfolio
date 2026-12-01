@@ -399,30 +399,26 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 @media (max-width: 760px) { .sun-hero .hero-inner { margin-top: 44px; } }
 .sun-hero { padding-top: 32px; }
 
-/* Contact: a sun rising from the bottom of the card, with the same orbit rings as the hero */
-.contact { position: relative; overflow: hidden; isolation: isolate; padding-bottom: 220px; }
+/* Contact: a tiny sun with one orbiting planet above the title */
+.contact { position: relative; isolation: isolate; padding-top: 168px; }
 .contact > * { position: relative; z-index: 2; }
 .contact::before {
-  content: ""; position: absolute; z-index: 0; left: 50%; bottom: -120px;
-  width: 240px; height: 240px; border-radius: 50%; transform: translateX(-50%);
-  background: radial-gradient(circle at 50% 35%, #FFFCEB 0%, #FFCB3D 45%, #F39A17 100%);
-  box-shadow: 0 0 120px 40px rgba(255,196,60,.45);
-  animation: contact-sun 6s ease-in-out infinite;
+  content: ""; position: absolute; z-index: 1; left: 50%; top: 66px;
+  width: 30px; height: 30px; border-radius: 50%; transform: translateX(-50%);
+  background: radial-gradient(circle at 40% 35%, #FFFCEB 0%, #FFCB3D 55%, #F39A17 100%);
+  box-shadow: 0 0 28px 8px rgba(255,196,60,.45);
 }
 .contact::after {
-  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  content: ""; position: absolute; z-index: 1; left: 50%; top: 36px; margin-left: -45px;
+  width: 90px; height: 90px; border-radius: 50%;
   background:
-    radial-gradient(circle at 50% calc(100% + 0px), transparent 189px, rgba(42,49,50,.12) 190px, transparent 191px),
-    radial-gradient(circle at 50% 100%, transparent 259px, rgba(42,49,50,.10) 260px, transparent 261px),
-    radial-gradient(circle at 50% 100%, transparent 339px, rgba(42,49,50,.08) 340px, transparent 341px),
-    radial-gradient(circle at 50% 100%, transparent 429px, rgba(42,49,50,.06) 430px, transparent 431px);
+    radial-gradient(circle at 50% 5px, var(--orange) 0 3.5px, transparent 4.5px),
+    radial-gradient(circle closest-side, transparent calc(100% - 5.6px), rgba(42,49,50,.16) calc(100% - 5px), transparent calc(100% - 4.4px));
+  animation: contact-orbit 14s linear infinite;
 }
-@keyframes contact-sun { 0%, 100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.04); } }
-@media (max-width: 760px) {
-  .contact { padding-bottom: 180px; }
-  .contact::before { width: 180px; height: 180px; bottom: -90px; }
-}
-@media (prefers-reduced-motion: reduce) { .contact::before { animation: none; } }
+@keyframes contact-orbit { to { transform: rotate(360deg); } }
+@media (max-width: 760px) { .contact { padding-top: 150px; } .contact::before { top: 56px; } .contact::after { top: 26px; } }
+@media (prefers-reduced-motion: reduce) { .contact::after { animation: none; } }
 #services .section-head { margin-bottom: 36px; }
 @media (max-width: 760px) { #services .section-head { margin-bottom: 28px; } }
 
@@ -446,7 +442,6 @@ main > section + section::before {
   background: radial-gradient(circle at 40% 35%, #FFFCEB 0%, #FFCB3D 55%, #F39A17 100%);
   box-shadow: 0 0 0 12px var(--bg), 0 0 0 13px rgba(42,49,50,.12), 0 0 18px 6px rgba(255,196,60,.45);
 }
-main > section.contact::before { display: none; }
 
 /* A small sun in the corner of each service card */
 .service { position: relative; }
