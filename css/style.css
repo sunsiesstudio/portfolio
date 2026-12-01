@@ -423,3 +423,5 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
   .contact::before { width: 180px; height: 180px; bottom: -90px; }
 }
 @media (prefers-reduced-motion: reduce) { .contact::before { animation: none; } }
+#services .section-head { margin-bottom: 36px; }
+@media (max-width: 760px) { #services .section-head { margin-bottom: 28px; } }
