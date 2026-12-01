@@ -212,8 +212,6 @@ section { padding: 120px 0; }
 .c-btn:hover { transform: translateY(-2px); background: #fff; border-color: var(--ink); }
 .c-btn.primary { background: var(--orange); border-color: var(--orange); color: #fff; }
 .c-btn.primary:hover { background: #e85000; border-color: #e85000; }
-.contact-links .c-btn.primary { flex-basis: 100%; max-width: 360px; }
-.contact-links { flex-direction: row; }
 @media (max-width: 760px) {
   .contact-links { flex-direction: column; align-items: center; }
   .contact-links .c-btn { width: 100%; max-width: 340px; }
@@ -399,3 +397,28 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 @media (max-width: 760px) { .hero .status { font-size: 13px; } }
 .sun-hero .hero-inner { margin-top: 28px; }
 .sun-hero { padding-top: 32px; }
+
+/* Contact: a sun rising from the bottom of the card, with the same orbit rings as the hero */
+.contact { position: relative; overflow: hidden; isolation: isolate; padding-bottom: 220px; }
+.contact > * { position: relative; z-index: 2; }
+.contact::before {
+  content: ""; position: absolute; z-index: 0; left: 50%; bottom: -120px;
+  width: 240px; height: 240px; border-radius: 50%; transform: translateX(-50%);
+  background: radial-gradient(circle at 50% 35%, #FFFCEB 0%, #FFCB3D 45%, #F39A17 100%);
+  box-shadow: 0 0 120px 40px rgba(255,196,60,.45);
+  animation: contact-sun 6s ease-in-out infinite;
+}
+.contact::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(circle at 50% calc(100% + 0px), transparent 189px, rgba(42,49,50,.12) 190px, transparent 191px),
+    radial-gradient(circle at 50% 100%, transparent 259px, rgba(42,49,50,.10) 260px, transparent 261px),
+    radial-gradient(circle at 50% 100%, transparent 339px, rgba(42,49,50,.08) 340px, transparent 341px),
+    radial-gradient(circle at 50% 100%, transparent 429px, rgba(42,49,50,.06) 430px, transparent 431px);
+}
+@keyframes contact-sun { 0%, 100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.04); } }
+@media (max-width: 760px) {
+  .contact { padding-bottom: 180px; }
+  .contact::before { width: 180px; height: 180px; bottom: -90px; }
+}
+@media (prefers-reduced-motion: reduce) { .contact::before { animation: none; } }
