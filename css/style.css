@@ -35,23 +35,21 @@ img { display: block; width: 100%; height: auto; }
 
 /* Nav: links either side of the stacked orange logo */
 .nav {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  gap: 48px;
-  padding: 28px 0;
+  gap: 24px;
+  padding: 24px 0;
   font-size: 16px;
 }
 .nav a { text-decoration: none; color: var(--muted); }
 .nav a:hover { color: var(--ink); }
-.nav .left { justify-self: end; display: flex; gap: 40px; }
-.nav .right { justify-self: start; display: flex; gap: 40px; }
+.nav .right { display: flex; gap: 40px; }
 .logo {
   font-family: var(--serif);
   font-size: 22px;
   line-height: 1.1;
   color: var(--orange) !important;
-  text-align: center;
 }
 
 /* Type */
@@ -305,18 +303,18 @@ footer .lang a:hover { color: var(--ink); }
 footer .lang a.on { color: var(--orange); font-weight: 600; }
 
 /* Sun hero: the sun follows Barcelona's clock and reacts to cursor, touch and tilt */
-.sun-hero { flex-direction: column; gap: 8px; padding: 32px 0 72px; min-height: 0; }
+.sun-hero { flex-direction: column; gap: 4px; padding: 8px 0 64px; min-height: 0; overflow: visible; overflow-x: clip; }
 .sun-system {
   position: relative;
-  width: min(74vw, 560px);
+  width: min(72vw, 40vh, 440px);
+  width: min(72vw, 40svh, 440px);
   aspect-ratio: 1 / 1;
-  --c0: #FFFCEB; --c1: #FFCB3D; --c2: #F39A17; --glow: 255,196,60;
   --gx: 50%; --gy: 50%; --blur: 80px; --spread: 12px; --alpha: .5;
 }
 .sun-halo {
   position: absolute; left: 50%; top: 50%; width: 130%; height: 130%;
   transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none;
-  background: radial-gradient(circle, rgba(var(--glow), .22) 0%, rgba(var(--glow), 0) 60%);
+  background: radial-gradient(closest-side, rgba(var(--glow), .24) 0%, rgba(var(--glow), 0) 100%);
   transition: background 1.2s ease;
 }
 .sun {
@@ -347,15 +345,35 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 }
 .pill:hover { transform: scale(1.08); background: #fff; }
 .pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
-.sun-clock { margin-top: 40px; font-size: 14px; color: var(--muted); letter-spacing: .02em; }
+.sun-hero { --c0: #FFFCEB; --c1: #FFCB3D; --c2: #F39A17; --glow: 255,196,60; }
+.sun-clock {
+  position: relative; z-index: 2;
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 8px 18px 8px 10px; margin-bottom: 8px;
+  border-radius: 99px; background: rgba(255,255,255,.7); border: 1px solid var(--line);
+}
+.sun-clock .sun-dot {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, var(--c0) 0%, var(--c1) 50%, var(--c2) 100%);
+  box-shadow: 0 0 12px 2px rgba(var(--glow), .55);
+}
+.sun-clock .city { font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.sun-clock .time { font-family: var(--serif); font-style: italic; font-size: 20px; line-height: 1; color: var(--ink); }
 @keyframes sun-spin { from { transform: translate(-50%, -50%) rotate(0deg); } to { transform: translate(-50%, -50%) rotate(360deg); } }
 @keyframes sun-unspin { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
 @keyframes sun-breathe { 0%, 100% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.04); } }
 @media (max-width: 760px) {
-  .sun-hero { padding: 48px 0 72px; }
-  .sun-system { width: 72vw; }
-  .pill { font-size: 14px; padding: 0 14px; }
+  .sun-hero { padding: 24px 0 56px; }
+  .sun-system { width: min(70vw, 38vh); width: min(70vw, 38svh); }
+  .pill { font-size: 13px; padding: 0 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .orbit, .pl, .sun { animation-play-state: paused; }
 }
+.hero .status {
+  padding: 10px 18px; border-radius: 99px;
+  background: rgba(255,255,255,.7); border: 1px solid var(--line);
+  font-size: 14px; line-height: 1.4; text-align: left;
+}
+.hero .status::before { flex-shrink: 0; box-shadow: 0 0 0 4px rgba(63,174,106,.15); }
+@media (max-width: 760px) { .hero .status { font-size: 13px; padding: 10px 16px; max-width: 100%; } }

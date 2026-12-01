@@ -20,10 +20,10 @@
     var h = parseInt(bcn({ hour: 'numeric', hour12: false }), 10);
     var phase = h >= 6 && h < 11 ? 'sunrise' : h >= 11 && h < 17 ? 'noon' : h >= 17 && h < 21 ? 'sunset' : 'night';
     var p = PAL[phase];
-    sys.style.setProperty('--c0', p[0]);
-    sys.style.setProperty('--c1', p[1]);
-    sys.style.setProperty('--c2', p[2]);
-    sys.style.setProperty('--glow', p[3]);
+    hero.style.setProperty('--c0', p[0]);
+    hero.style.setProperty('--c1', p[1]);
+    hero.style.setProperty('--c2', p[2]);
+    hero.style.setProperty('--glow', p[3]);
     hero.setAttribute('data-phase', phase);
     if (clockEl) clockEl.textContent = bcn({ hour: '2-digit', minute: '2-digit' });
   }
