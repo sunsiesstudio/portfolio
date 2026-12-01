@@ -402,3 +402,32 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
 @media (max-width: 760px) { #services .section-head { margin-bottom: 28px; } }
 .contact { padding-top: 88px; padding-bottom: 88px; }
 @media (max-width: 760px) { .contact { padding-top: 52px; padding-bottom: 52px; } }
+
+/* Earlier work & experiments */
+#archive { padding-top: 40px; }
+#archive .section-head { margin-bottom: 40px; }
+.archive { list-style: none; max-width: 920px; margin: 0 auto; }
+.arch-item {
+  display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 32px; align-items: start;
+  padding: 36px 0; border-top: 1px solid var(--line);
+}
+.arch-item:last-child { border-bottom: 1px solid var(--line); }
+.arch-year { font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--orange); line-height: 1.3; }
+.arch-body h3 { font-size: 24px; font-weight: 500; letter-spacing: -0.4px; line-height: 1.3; color: var(--ink); }
+.arch-body p { margin: 10px 0 16px; color: var(--muted); font-size: 16px; max-width: 600px; }
+.arch-body .tag { background: transparent; color: var(--ink); border: 1px solid rgba(42,49,50,.22); }
+.arch-cta { padding-top: 4px; }
+.arch-link {
+  display: inline-flex; align-items: center; gap: 8px; white-space: nowrap;
+  font-size: 15px; font-weight: 500; color: var(--ink); text-decoration: none;
+  padding: 10px 16px; border-radius: 99px; border: 1px solid rgba(42,49,50,.22);
+  transition: background .2s ease, border-color .2s ease;
+}
+.arch-link:hover { background: #fff; border-color: var(--ink); }
+.arch-nda { display: inline-block; padding: 10px 0; font-size: 14px; color: var(--muted); white-space: nowrap; }
+@media (max-width: 760px) {
+  .arch-item { grid-template-columns: 1fr; gap: 8px; padding: 28px 0; }
+  .arch-body h3 { font-size: 21px; }
+  .arch-cta { padding-top: 4px; }
+  .arch-nda { padding: 0; }
+}
