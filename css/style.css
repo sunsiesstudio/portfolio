@@ -524,3 +524,18 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 @media (prefers-reduced-motion: reduce) { .card:hover .media img, .card:hover .card-cta svg { transform: none; } }
 .work-grid { gap: 72px 40px; }
 @media (max-width: 760px) { .work-grid { gap: 56px; } }
+
+/* Cards closed again: a soft container around image and text */
+.card { background: #fff; border: 1px solid var(--line); border-radius: 32px; padding: 12px 12px 28px; }
+.card .media { border-radius: 22px; }
+.card .body { padding: 24px 16px 0; }
+.work-grid .card.feature { padding: 12px; gap: 40px; }
+.card.feature .body { padding: 20px 32px 20px 0; }
+.work-grid { gap: 32px; }
+@media (max-width: 760px) {
+  .card { border-radius: 28px; padding: 10px 10px 24px; }
+  .card .media { border-radius: 20px; }
+  .card .body, .card.feature .body { padding: 20px 12px 0; }
+  .work-grid .card.feature { padding: 10px 10px 24px; }
+  .work-grid { gap: 20px; }
+}
