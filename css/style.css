@@ -568,3 +568,13 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
   .card p.card-desc { margin-top: 12px; font-size: 15px; }
   .card-foot { margin-top: 18px; }
 }
+
+/* One spacing scale for section openings: hero to work, and title to content */
+.section-head, #services .section-head, #archive .section-head { margin-bottom: 48px; }
+.sun-hero { padding-bottom: 32px; }
+#work { padding-top: 80px; }
+@media (max-width: 760px) {
+  .section-head, #services .section-head, #archive .section-head { margin-bottom: 32px; }
+  .sun-hero { padding-bottom: 24px; }
+  #work { padding-top: 64px; }
+}
