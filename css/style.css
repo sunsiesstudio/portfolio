@@ -622,3 +622,16 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 @media (prefers-reduced-motion: reduce) {
   .lightbox img { transform: none; transition: opacity .15s ease; }
 }
+
+/* Link or video sits under the thumbnail as a round icon button */
+.arch-media { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.arch-icon {
+  display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+  border-radius: 50%; border: 1px solid rgba(42,49,50,.22); color: var(--ink); text-decoration: none;
+  transition: transform 100ms ease-out, background-color .2s ease, border-color .2s ease;
+}
+.arch-icon:hover { background: #fff; border-color: var(--ink); }
+.arch-icon:active { transform: scale(0.94); }
+.arch-icon:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+@media (max-width: 760px) { .arch-media { gap: 10px; } }
+.arch-thumb { box-shadow: inset 0 0 0 1px rgba(42,49,50,.06); border: 1px solid var(--line); }
