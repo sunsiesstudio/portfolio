@@ -584,3 +584,17 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 /* Archive galleries: a single wide photo spans the strip */
 .arch-gallery img.wide { grid-column: span 3; aspect-ratio: 3 / 2; }
 @media (max-width: 760px) { .arch-gallery img.wide { flex: 0 0 100%; width: 100%; } }
+
+/* Earlier work: one small image top-left, then the same block for every project */
+.arch-item { grid-template-columns: 112px minmax(0, 1fr); gap: 32px; align-items: start; }
+.arch-thumb { width: 112px; height: 112px; object-fit: cover; border-radius: 18px; background: var(--card); }
+.arch-body .arch-year { font-size: 16px; margin: 0 0 4px; line-height: 1.3; }
+.arch-body h3 { margin: 0; }
+.arch-body > p:not(.arch-year) { margin: 10px 0 16px; }
+.arch-body .arch-cta { margin-top: 16px; padding: 0; }
+@media (max-width: 760px) {
+  .arch-item { grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 28px 0; }
+  .arch-thumb { width: 64px; height: 64px; border-radius: 14px; }
+  .arch-body .arch-year { font-size: 15px; }
+}
+.arch-body .arch-year { color: var(--orange); }
