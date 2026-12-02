@@ -635,3 +635,17 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 .arch-icon:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 @media (max-width: 760px) { .arch-media { gap: 10px; } }
 .arch-thumb { box-shadow: inset 0 0 0 1px rgba(42,49,50,.06); border: 1px solid var(--line); }
+
+/* Link or video: a small badge on the thumbnail's corner instead of a separate button */
+.arch-media { position: relative; display: block; width: 112px; }
+.arch-icon {
+  position: absolute; right: -8px; bottom: -8px; width: 34px; height: 34px;
+  background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 12px rgba(42,49,50,.14);
+}
+.arch-icon svg { width: 14px; height: 14px; }
+.arch-icon::after { content: ""; position: absolute; inset: -6px; }
+@media (max-width: 760px) {
+  .arch-media { width: 64px; }
+  .arch-icon { width: 28px; height: 28px; right: -6px; bottom: -6px; }
+  .arch-icon svg { width: 12px; height: 12px; }
+}
