@@ -540,15 +540,6 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
   .work-grid { gap: 20px; }
 }
 
-/* Services: white cards like the projects, with a small line drawing for each skill */
-.service { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 32px; }
-.svc-art { position: absolute; top: 30px; right: 28px; width: 104px; height: auto; }
-.service .num { min-height: 84px; }
-@media (max-width: 760px) {
-  .svc-art { top: 26px; right: 24px; width: 92px; }
-  .service .num { min-height: 70px; }
-}
-
 /* Card spacing: one rhythm. Meta sits tight on the title, the result sits under it, then text, then actions */
 .card .body p { margin: 0; }
 .card p.card-meta { margin: 0 0 6px; font-size: 14px; line-height: 1.4; }
@@ -589,3 +580,7 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 }
 .arch-body { min-width: 0; }
 @media (max-width: 760px) { .arch-item { grid-template-columns: minmax(0, 1fr); } }
+
+/* Archive galleries: a single wide photo spans the strip */
+.arch-gallery img.wide { grid-column: span 3; aspect-ratio: 3 / 2; }
+@media (max-width: 760px) { .arch-gallery img.wide { flex: 0 0 100%; width: 100%; } }
