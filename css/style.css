@@ -539,3 +539,12 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
   .work-grid .card.feature { padding: 10px 10px 24px; }
   .work-grid { gap: 20px; }
 }
+
+/* Services: white cards like the projects, with a small line drawing for each skill */
+.service { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 32px; }
+.svc-art { position: absolute; top: 30px; right: 28px; width: 104px; height: auto; }
+.service .num { min-height: 84px; }
+@media (max-width: 760px) {
+  .svc-art { top: 26px; right: 24px; width: 92px; }
+  .service .num { min-height: 70px; }
+}
