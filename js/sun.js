@@ -66,6 +66,37 @@
     window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
     if (history.replaceState) history.replaceState(null, '', '#' + id);
   });
+  // Earlier work: tap a thumbnail to see it large. It grows out of the thumbnail and shrinks back into it.
+  var dlg = document.createElement('dialog');
+  dlg.className = 'lightbox';
+  dlg.innerHTML = '<img alt=""><button class="lb-close" type="button" aria-label="Close">\u00d7</button>';
+  document.body.appendChild(dlg);
+  var lbImg = dlg.querySelector('img'), lastThumb = null;
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function originFrom(el) {
+    var r = el.getBoundingClientRect();
+    dlg.style.setProperty('--dx', (r.left + r.width / 2 - window.innerWidth / 2) + 'px');
+    dlg.style.setProperty('--dy', (r.top + r.height / 2 - window.innerHeight / 2) + 'px');
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.arch-zoom');
+    if (!b) return;
+    lastThumb = b;
+    var t = b.querySelector('img');
+    lbImg.src = b.getAttribute('data-full');
+    lbImg.alt = t ? t.alt : '';
+    originFrom(b);
+    dlg.showModal();
+    requestAnimationFrame(function () { dlg.classList.add('open'); });
+  });
+  function closeLb() {
+    if (!dlg.open) return;
+    if (lastThumb) originFrom(lastThumb);
+    dlg.classList.remove('open');
+    setTimeout(function () { dlg.close(); if (lastThumb) lastThumb.focus(); }, reduceMotion ? 0 : 260);
+  }
+  dlg.addEventListener('click', closeLb);
+  dlg.addEventListener('cancel', function (e) { e.preventDefault(); closeLb(); });
   tick();
   paint();
   setInterval(tick, 30000);
