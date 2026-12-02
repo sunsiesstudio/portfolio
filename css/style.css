@@ -336,7 +336,7 @@ footer .lang a.on { color: var(--orange); font-weight: 600; }
   background: radial-gradient(circle at var(--gx) var(--gy), var(--c0) 0%, var(--c1) 45%, var(--c2) 100%);
   box-shadow: 0 0 var(--blur) var(--spread) rgba(var(--glow), var(--alpha));
   z-index: 1;
-  animation: sun-breathe 6s ease-in-out infinite;
+  transform: translate(-50%, -50%);
   transition: box-shadow .6s ease;
 }
 .orbit {
@@ -444,4 +444,51 @@ section { padding: 96px 0; }
 @media (max-width: 760px) {
   section { padding: 64px 0; }
   #archive { padding-top: 32px; padding-bottom: 24px; }
+}
+
+
+/* ---------- Apple-design pass: type, feedback, materials ---------- */
+html { overflow-x: clip; -webkit-tap-highlight-color: transparent; }
+body { letter-spacing: 0; }
+
+/* Tracking and leading scale with size: tight on display, neutral on body, a touch open on small labels */
+.display { letter-spacing: -0.025em; line-height: 1.08; }
+.h2 { letter-spacing: -0.02em; line-height: 1.15; }
+.hero .hi { letter-spacing: -0.01em; }
+.card h3, .arch-body h3, .service h3 { letter-spacing: -0.015em; line-height: 1.25; }
+.sub { letter-spacing: -0.005em; }
+.tag, .pill, .facts, footer, .arch-nda, .stat .text { letter-spacing: 0.005em; }
+.stat .num { letter-spacing: -0.02em; }
+
+/* Feedback on press, not on hover. Hover only changes colour; nothing jumps or floats */
+.btn, .c-btn, .pill, .arch-link, .card, .next { transition: transform 100ms ease-out, background-color .2s ease, border-color .2s ease, color .2s ease; }
+.btn:hover, .c-btn:hover, .card:hover, .pill:hover { transform: none; }
+.btn:active, .c-btn:active, .pill:active, .arch-link:active { transform: scale(0.97); }
+.card:active, .next:active { transform: scale(0.99); }
+.pill:hover { background: #fff; }
+.card:hover { box-shadow: none; }
+
+/* Translucent nav that content scrolls under, with a soft scroll edge instead of a divider */
+.site-top { position: sticky; top: 0; z-index: 40; }
+.site-top::before {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: calc(50% - 50vw); right: calc(50% - 50vw);
+  background: rgba(248, 246, 243, 0.72);
+  -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%);
+  -webkit-mask-image: linear-gradient(#000 75%, transparent); mask-image: linear-gradient(#000 75%, transparent);
+}
+.site-top .nav { padding: 18px 0 22px; }
+section[id], [id="contact"] { scroll-margin-top: 72px; }
+
+/* Accessibility preferences */
+@media (prefers-reduced-transparency: reduce) {
+  .site-top::before { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .pill { background: #fff; }
+}
+@media (prefers-contrast: more) {
+  .pill, .c-btn, .arch-link, .tag { border-color: var(--ink); }
+  .site-top::before { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; border-bottom: 1px solid var(--ink); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn:active, .c-btn:active, .pill:active, .arch-link:active, .card:active, .next:active { transform: none; }
 }

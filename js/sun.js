@@ -59,8 +59,11 @@
     var target = id && document.getElementById(id);
     if (!target) return;
     e.preventDefault();
-    var top = target.getBoundingClientRect().top + window.pageYOffset;
-    window.scrollTo({ top: top, behavior: 'smooth' });
+    var bar = document.querySelector('.site-top');
+    var offset = bar ? bar.offsetHeight : 0;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
     if (history.replaceState) history.replaceState(null, '', '#' + id);
   });
   tick();
