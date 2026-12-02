@@ -548,3 +548,23 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
   .svc-art { top: 26px; right: 24px; width: 92px; }
   .service .num { min-height: 70px; }
 }
+
+/* Card spacing: one rhythm. Meta sits tight on the title, the result sits under it, then text, then actions */
+.card .body p { margin: 0; }
+.card p.card-meta { margin: 0 0 6px; font-size: 14px; line-height: 1.4; }
+.card h3 { line-height: 1.15; }
+.card p.card-stat {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; column-gap: 10px;
+  margin: 14px 0 0; font-size: 16px; line-height: 1.35;
+}
+.card-stat .n { margin: 0; line-height: 1; }
+.card p.card-desc { margin: 14px 0 0; line-height: 1.55; }
+.card-foot { margin-top: 22px; row-gap: 16px; }
+@media (max-width: 760px) {
+  .card .body, .card.feature .body { padding: 20px 14px 4px; }
+  .card h3, .card.feature h3 { font-size: 24px; }
+  .card-stat .n { font-size: 22px; }
+  .card p.card-stat { margin-top: 12px; font-size: 15px; }
+  .card p.card-desc { margin-top: 12px; font-size: 15px; }
+  .card-foot { margin-top: 18px; }
+}
