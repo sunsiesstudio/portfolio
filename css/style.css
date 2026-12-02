@@ -492,3 +492,35 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
   html { scroll-behavior: auto; }
   .btn:active, .c-btn:active, .pill:active, .arch-link:active, .card:active, .next:active { transform: none; }
 }
+
+/* ---------- Project cards ---------- */
+.card { background: transparent; padding: 0; border-radius: 0; }
+.card .media { border-radius: 24px; overflow: hidden; background: var(--card); }
+.card .media img { transition: transform 700ms cubic-bezier(.2,.7,.2,1); }
+.card:hover .media img { transform: scale(1.025); }
+.card .body { padding: 24px 4px 0; }
+.card-meta { font-size: 14px; color: var(--muted); letter-spacing: 0.005em; margin: 0 0 6px; }
+.card h3 { font-size: 30px; }
+.card-stat { margin: 14px 0 0; font-size: 16px; color: var(--ink); line-height: 1.4; }
+.card-stat .n { font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--orange); letter-spacing: -0.02em; margin-right: 4px; }
+.card p.card-desc { margin: 10px 0 20px; color: var(--muted); font-size: 16px; max-width: 520px; }
+.card-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.card-foot .tags { margin: 0; }
+.card-cta { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 500; color: var(--ink); white-space: nowrap; }
+.card-cta svg { transition: transform 200ms ease-out; }
+.card:hover .card-cta { color: var(--orange); }
+.card:hover .card-cta svg { transform: translateX(3px); }
+
+/* First project: wide, image and text side by side */
+.work-grid .card.feature { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.card.feature .body { padding: 0; }
+.card.feature h3 { font-size: 40px; letter-spacing: -0.02em; }
+@media (max-width: 760px) {
+  .work-grid .card.feature { display: block; }
+  .card.feature .body { padding: 22px 4px 0; }
+  .card h3, .card.feature h3 { font-size: 26px; }
+  .card-stat .n { font-size: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .card:hover .media img, .card:hover .card-cta svg { transform: none; } }
+.work-grid { gap: 72px 40px; }
+@media (max-width: 760px) { .work-grid { gap: 56px; } }
