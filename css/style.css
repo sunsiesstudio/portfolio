@@ -578,3 +578,14 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
   .sun-hero { padding-bottom: 24px; }
   #work { padding-top: 64px; }
 }
+
+/* Small image strip inside an archive entry */
+.arch-gallery { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 20px; max-width: 640px; }
+.arch-gallery img { aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; background: var(--card); }
+@media (max-width: 760px) {
+  .arch-gallery { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; margin-right: -20px; padding-right: 20px; scrollbar-width: none; }
+  .arch-gallery::-webkit-scrollbar { display: none; }
+  .arch-gallery img { flex: 0 0 132px; width: 132px; scroll-snap-align: start; border-radius: 12px; }
+}
+.arch-body { min-width: 0; }
+@media (max-width: 760px) { .arch-item { grid-template-columns: minmax(0, 1fr); } }
