@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accesibilidad web y en apps: por dónde empezar | Martina Solés</title>
+<meta name="description" content="Por dónde empezar con la accesibilidad en tu web o app: qué pide la European Accessibility Act, los errores más comunes y cómo la diseñé en un kiosco de hotel.">
+<link rel="canonical" href="https://martinasoles.com/es/blog/accesibilidad-web-y-apps/">
+<link rel="alternate" hreflang="es" href="https://martinasoles.com/es/blog/accesibilidad-web-y-apps/">
+<link rel="alternate" hreflang="en" href="https://martinasoles.com/blog/accessibility-websites-and-apps/">
+<link rel="alternate" hreflang="x-default" href="https://martinasoles.com/blog/accessibility-websites-and-apps/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Accesibilidad web y en apps: por dónde empezar | Martina Solés">
+<meta property="og:description" content="Por dónde empezar con la accesibilidad en tu web o app: qué pide la European Accessibility Act, los errores más comunes y cómo la diseñé en un kiosco de hotel.">
+<meta property="og:url" content="https://martinasoles.com/es/blog/accesibilidad-web-y-apps/">
+<meta property="og:image" content="https://martinasoles.com/images/kiosk/06.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Accesibilidad en webs y apps: por dónde empezar (y por qué ya no es opcional)", "description": "Por dónde empezar con la accesibilidad en tu web o app: qué pide la European Accessibility Act, los errores más comunes y cómo la diseñé en un kiosco de hotel.", "inLanguage": "es", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "image": "https://martinasoles.com/images/kiosk/06.png", "mainEntityOfPage": "https://martinasoles.com/es/blog/accesibilidad-web-y-apps/", "author": {"@type": "Person", "name": "Martina Solés", "jobTitle": "Senior Product Designer", "url": "https://martinasoles.com/", "sameAs": ["https://www.linkedin.com/in/martinasoles/"]}, "publisher": {"@type": "Person", "name": "Martina Solés", "jobTitle": "Senior Product Designer", "url": "https://martinasoles.com/", "sameAs": ["https://www.linkedin.com/in/martinasoles/"]}, "keywords": "Accesibilidad, UX/UI, WCAG"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Martina Solés", "item": "https://martinasoles.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://martinasoles.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Accesibilidad en webs y apps: por dónde empezar (y por qué ya no es opcional)", "item": "https://martinasoles.com/es/blog/accesibilidad-web-y-apps/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<meta name="theme-color" content="#f8f6f3">
+<link rel="stylesheet" href="../../../css/style.css?v=20261208b">
+</head>
+<body>
+<div class="wrap site-top">
+<nav class="nav">
+  <a class="logo" href="../../../es/index.html">Martina Solés</a>
+  <div class="right"><a href="../../../es/blog/" aria-current="page">Blog</a><a href="../../../es/index.html#contact">Contacto</a></div>
+</nav>
+</div>
+<main>
+<div class="wrap">
+<article class="post">
+<header class="cs-head post-head">
+  <p class="label"><a href="../">Blog</a> · 8 de diciembre de 2026 · 3 min de lectura</p>
+  <h1 class="display">Accesibilidad en webs y apps: por dónde empezar (y por qué ya no es opcional)</h1>
+  <p class="sub">Lo que he aprendido diseñando para pantallas táctiles en recepciones de hotel, webs y apps móviles. Una guía práctica para empezar sin agobiarte.</p>
+  <div class="tags"><span class="tag">Accesibilidad</span><span class="tag">UX/UI</span><span class="tag">WCAG</span></div>
+  <div class="cs-hero"><div class="frame"><img src="../../../images/kiosk/06.png" alt="Kiosco de check-in con zonas táctiles grandes y alto contraste" width="1600" height="1000"></div></div>
+</header>
+<div class="post-body">
+<p class="byline">Por Martina Solés</p>
+<p>La accesibilidad suele quedarse para el final, como algo que "ya revisaremos". Pero diseñar para que todo el mundo pueda usar tu producto no es un extra: suele hacerlo mejor para todos.</p>
+<h2 class="h2">Por qué ya no es opcional</h2>
+<p>Desde el 28 de junio de 2025 se aplica en la UE la European Accessibility Act. En España se aplica a través de la Ley 11/2023. Afecta a muchos productos y servicios digitales para consumidores, como el comercio electrónico, la banca, el transporte o los terminales de autoservicio, incluidas sus webs y apps.</p>
+<p>No soy abogada, así que si tu producto está en uno de esos sectores, te recomiendo confirmar con alguien legal qué te aplica. Lo que sí te puedo contar es cómo se diseña para que sea accesible.</p>
+<h2 class="h2">Un caso real: un kiosco en la recepción de un hotel</h2>
+<p>En Guestline rediseñé un kiosco de check-in que se usa de pie, con prisa, a veces con maletas y a veces sin gafas. La auditoría mostró problemas muy físicos: los kioscos estaban demasiado altos y el teclado en pantalla ocupaba un tercio de la pantalla.</p>
+<p>La accesibilidad fue uno de los cuatro principios del rediseño:</p>
+<ul class="list"><li><strong>Zonas táctiles grandes</strong>, fáciles de tocar sin apuntar.</li><li><strong>Alto contraste</strong> y tipografía que cumple WCAG.</li><li><strong>Menos carga cognitiva</strong>: datos ya rellenados, indicadores de progreso y lenguaje claro.</li><li><strong>Menos pasos</strong>: el check-in pasó de 8 a 10 pantallas fragmentadas a 4 pasos.</li></ul>
+<p>El check-in fue un 35% más rápido y el uso del autoservicio se duplicó hasta el 50%. Lo que ayuda a quien tiene una discapacidad ayuda también a quien llega cansado de un vuelo.</p>
+<h2 class="h2">Los errores más comunes (y fáciles de arreglar)</h2>
+<ul class="list"><li><strong>Poco contraste</strong>, sobre todo en textos grises claros y botones desactivados.</li><li><strong>Botones e iconos sin texto</strong>, que un lector de pantalla no sabe leer.</li><li><strong>Formularios sin etiquetas visibles</strong>, solo con el texto de ejemplo dentro del campo.</li><li><strong>Errores que solo se indican con color rojo</strong>, sin un mensaje que diga qué pasa.</li><li><strong>Zonas táctiles diminutas</strong> en móvil.</li><li><strong>No se puede navegar con teclado</strong>, o no se ve dónde está el foco.</li><li><strong>Animaciones que no se pueden reducir</strong>, que marean a algunas personas.</li></ul>
+<h2 class="h2">Por dónde empezar</h2>
+<ol class="steps"><li><strong>Revisa los flujos clave primero.</strong> Registro, compra, reserva o contacto. No hace falta arreglarlo todo a la vez.</li><li><strong>Prueba con teclado y con lector de pantalla.</strong> VoiceOver en iPhone o Mac y TalkBack en Android, durante diez minutos, enseñan muchísimo.</li><li><strong>Mete la accesibilidad en el sistema de diseño.</strong> Si los colores, los tamaños y los componentes ya cumplen, cada pantalla nueva nace accesible.</li><li><strong>Escribe claro.</strong> Botones que dicen lo que hacen y errores que explican cómo arreglarlos.</li><li><strong>Pruébalo con personas reales</strong>, incluidas personas con discapacidad si puedes.</li></ol>
+<h2 class="h2">En qué te puedo ayudar</h2>
+<ul class="list"><li>Revisar la accesibilidad de tu web o app y priorizar qué arreglar primero.</li><li>Rediseñar los flujos clave para que sean accesibles y más fáciles para todos.</li><li>Incluir la accesibilidad en tu sistema de diseño, para que no dependa de revisar cada pantalla.</li></ul>
+</div>
+<aside class="post-cta">
+  <h2 class="display">¿Hablamos?</h2>
+  <p>Trabajo en remoto con startups, empresas y marcas, y estoy abierta a puestos a jornada completa. Cuéntame en qué estás trabajando.</p>
+  <div class="contact-links">
+    <a class="c-btn primary" href="mailto:martinasoles@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>martinasoles@gmail.com</span></a>
+    <a class="c-btn" href="https://www.linkedin.com/in/martinasoles/" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <a class="c-btn" href="../../../es/index.html#work"><span>Ver proyectos</span></a>
+  </div>
+</aside>
+<nav class="post-more" aria-label="Más artículos">
+  <p class="label">Más artículos</p>
+  <ul><li><a href="../disenadora-de-producto-freelance/">Diseñadora de producto freelance: qué hago y cuándo te conviene contratarme<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../como-disenar-una-app-desde-cero/">Cómo diseñar una app desde cero: el proceso que seguí con Primeros Alimentos<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../sistemas-de-diseno-white-label/">Sistemas de diseño white-label: un producto que cada cliente siente como suyo<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../auditoria-ux-aumentar-conversion/">Auditoría UX: cómo encontramos por qué se iban los usuarios de un motor de reservas<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../disenar-y-programar-apps-con-ia/">Diseñar y programar apps con IA siendo diseñadora: lo que me ha funcionado<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul>
+</nav>
+</article>
+</div>
+</main>
+<footer><p>Martina Solés · Senior Product Designer · Barcelona</p><div class="lang"><a href="../../../blog/accessibility-websites-and-apps/" hreflang="en">EN</a><a href="../../../es/blog/accesibilidad-web-y-apps/" hreflang="es" class="on">ES</a></div></footer>
+</body>
+</html>

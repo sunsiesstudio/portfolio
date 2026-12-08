@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White-label design systems: how to design them | Martina Solés</title>
+<meta name="description" content="What a white-label design system is, when you need one, and how I designed one shared across Guestline&#x27;s kiosk, guest portal and booking engine.">
+<link rel="canonical" href="https://martinasoles.com/blog/white-label-design-systems/">
+<link rel="alternate" hreflang="es" href="https://martinasoles.com/es/blog/sistemas-de-diseno-white-label/">
+<link rel="alternate" hreflang="en" href="https://martinasoles.com/blog/white-label-design-systems/">
+<link rel="alternate" hreflang="x-default" href="https://martinasoles.com/blog/white-label-design-systems/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="White-label design systems: how to design them | Martina Solés">
+<meta property="og:description" content="What a white-label design system is, when you need one, and how I designed one shared across Guestline&#x27;s kiosk, guest portal and booking engine.">
+<meta property="og:url" content="https://martinasoles.com/blog/white-label-design-systems/">
+<meta property="og:image" content="https://martinasoles.com/images/kiosk/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "White-label design systems: one product every client feels is theirs", "description": "What a white-label design system is, when you need one, and how I designed one shared across Guestline's kiosk, guest portal and booking engine.", "inLanguage": "en", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "image": "https://martinasoles.com/images/kiosk/cover.jpg", "mainEntityOfPage": "https://martinasoles.com/blog/white-label-design-systems/", "author": {"@type": "Person", "name": "Martina Solés", "jobTitle": "Senior Product Designer", "url": "https://martinasoles.com/", "sameAs": ["https://www.linkedin.com/in/martinasoles/"]}, "publisher": {"@type": "Person", "name": "Martina Solés", "jobTitle": "Senior Product Designer", "url": "https://martinasoles.com/", "sameAs": ["https://www.linkedin.com/in/martinasoles/"]}, "keywords": "Design systems, White-label, B2B SaaS"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Martina Solés", "item": "https://martinasoles.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://martinasoles.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "White-label design systems: one product every client feels is theirs", "item": "https://martinasoles.com/blog/white-label-design-systems/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta name="theme-color" content="#f8f6f3">
+<link rel="stylesheet" href="../../css/style.css?v=20261208b">
+</head>
+<body>
+<div class="wrap site-top">
+<nav class="nav">
+  <a class="logo" href="../../index.html">Martina Solés</a>
+  <div class="right"><a href="../../blog/" aria-current="page">Blog</a><a href="../../index.html#contact">Contact</a></div>
+</nav>
+</div>
+<main>
+<div class="wrap">
+<article class="post">
+<header class="cs-head post-head">
+  <p class="label"><a href="../">Blog</a> · 8 December 2026 · 3 min read</p>
+  <h1 class="display">White-label design systems: one product every client feels is theirs</h1>
+  <p class="sub">How to design one product that hundreds of clients can dress in their own brand without breaking usability. With a real hotel case study.</p>
+  <div class="tags"><span class="tag">Design systems</span><span class="tag">White-label</span><span class="tag">B2B SaaS</span></div>
+  <div class="cs-hero"><div class="frame"><img src="../../images/kiosk/cover.jpg" alt="GuestStay check-in kiosk branded for Point A Hotels" width="1600" height="1000"></div></div>
+</header>
+<div class="post-body">
+<p class="byline">By Martina Solés</p>
+<p>If you sell a product to other businesses, sooner or later they ask: "can it have our logo and our colours?". A white-label design system is what lets you say yes without redesigning the product for every client.</p>
+<h2 class="h2">What a white-label design system is</h2>
+<p>It's a design system (components, type, colour, spacing, rules) built from the start so each client can apply their own brand. The structure, flows and usability are the same for everyone. What changes is the visual layer, and only within certain limits.</p>
+<p>Those limits are the key. If clients can change everything, the product breaks. If they can't change anything, it never feels like theirs.</p>
+<h2 class="h2">The case: three products, one system</h2>
+<p>At Guestline, a platform with more than 3,500 hotels, I designed the products guests use: the check-in kiosk, the web portal for pre-check-in and managing a stay, and the booking engine hotels embed on their websites.</p>
+<p>All three share a single design system. A hotel applies its brand once and sees it everywhere, and guests get a consistent experience from booking to check-out.</p>
+<h2 class="h2">What each client can change (and what they can't)</h2>
+<p>On the kiosk, each hotel sets its logo, colours and typeface. On the booking engine, they can also adjust corner radius to match their website.</p>
+<p>What doesn't change is everything that affects whether people can do what they came to do:</p>
+<ul class="list"><li><strong>The order of steps</strong> and the structure of each flow.</li><li><strong>Touch target sizes</strong>, especially on the kiosk.</li><li><strong>Minimum contrast and readable type</strong>, to meet WCAG.</li><li><strong>The language of states</strong>: errors, validation and confirmations.</li></ul>
+<h2 class="h2">Principles before components</h2>
+<p>Before designing a single button, I set four principles to guide every decision: clarity, autonomy, accessibility and brand adaptability. When a client asked for something that clashed with accessibility, for example, the principle was already agreed and the conversation was much easier.</p>
+<h2 class="h2">Results</h2>
+<ul class="list"><li>On the kiosk, check-in was 35% faster and self-service use doubled to 50%.</li><li>On the booking engine, conversion went from 10 to 20%.</li><li>At Classik Hotel Collection in Berlin, 100% of guests were using the kiosk voluntarily within four weeks.</li></ul>
+<p>None of these products was redesigned for each hotel. They all adapt from the same system.</p>
+<h2 class="h2">Signs you need a white-label design system</h2>
+<ul class="list"><li>You sell the same product to several clients and each one wants "their version".</li><li>Your team maintains several near-identical copies of the same screens.</li><li>Every customisation ends up breaking something on mobile or in accessibility.</li><li>You're launching several brands or products and want them to feel like one family.</li></ul>
+<h2 class="h2">What I learned</h2>
+<p>A design system isn't a Figma library. It's an agreement between design, development and business about what can be changed and what can't. I built my first design system at BeInCrypto, with templates for 12 languages and dark mode, and that's where I learned that documenting and explaining it matters as much as designing it.</p>
+<h2 class="h2">How I can help</h2>
+<ul class="list"><li>Auditing your product to see which parts can become a shared system.</li><li>Defining the principles and customisation limits.</li><li>Designing components, tokens and documentation with your development team.</li><li>Getting the system ready for several brands, languages and screens, from kiosk to mobile.</li></ul>
+</div>
+<aside class="post-cta">
+  <h2 class="display">Let's talk</h2>
+  <p>I work remotely with startups, companies and brands, and I'm open to full-time roles. Tell me what you're working on.</p>
+  <div class="contact-links">
+    <a class="c-btn primary" href="mailto:martinasoles@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>martinasoles@gmail.com</span></a>
+    <a class="c-btn" href="https://www.linkedin.com/in/martinasoles/" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <a class="c-btn" href="../../index.html#work"><span>See projects</span></a>
+  </div>
+</aside>
+<nav class="post-more" aria-label="More articles">
+  <p class="label">More articles</p>
+  <ul><li><a href="../freelance-product-designer/">Freelance product designer: what I do and when it makes sense<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../how-to-design-an-app-from-scratch/">How to design an app from scratch: the process I followed with Primeros Alimentos<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../ux-audit-increase-conversion/">UX audit: how we found out why users were leaving a booking engine<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../designing-and-building-apps-with-ai/">Designing and building apps with AI as a designer: what has worked for me<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../accessibility-websites-and-apps/">Accessibility in websites and apps: where to start (and why it&#x27;s no longer optional)<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul>
+</nav>
+</article>
+</div>
+</main>
+<footer><p>Martina Solés · Senior Product Designer · Barcelona</p><div class="lang"><a href="../../blog/white-label-design-systems/" hreflang="en" class="on">EN</a><a href="../../es/blog/sistemas-de-diseno-white-label/" hreflang="es">ES</a></div></footer>
+</body>
+</html>
