@@ -1,0 +1,37 @@
+# Martina Solés
+
+> Product and UX designer based in Barcelona, Spain, with 8 years of experience designing apps and digital products end to end (B2B SaaS, hospitality tech, mobile, AI products). Available remotely for freelance projects and in-house roles, including part-time. Works in English, Spanish and Catalan. Contact: https://martinasoles.com/#contact · LinkedIn: https://www.linkedin.com/in/martinasoles/
+
+## Services
+- App and digital product design: research, flows, UX/UI for iOS, Android and web, handoff or a working first version.
+- UX audits and redesigns: find where and why users drop off, test with users, prioritise fixes.
+- Design systems, including white-label systems for several brands.
+- Website and app accessibility (WCAG reviews, screen reader testing).
+- UX for hotels and hospitality tech: booking engines, pre-check-in, self-service kiosks.
+- Working prototypes and MVPs designed and built with AI.
+
+## Selected results
+- Guestline Direct Booking Manager (hotel booking engine): booking conversion from 10% to 20%, bookings 25% faster, around 20% fewer drop-offs.
+- Guestline GuestStay Kiosk: check-in 35% faster, self-service use doubled to 50%, 20% upsell conversion.
+- Guestline GuestStay Portal: kiosk check-in in under a minute after pre-check-in.
+- Primeros Alimentos: baby-feeding app designed and built solo, live on the App Store.
+
+## Case studies
+- [Primeros Alimentos](https://martinasoles.com/work/primeros-alimentos.html)
+- [Direct Booking Manager](https://martinasoles.com/work/guestline-booking-engine.html)
+- [GuestStay Portal](https://martinasoles.com/work/guestline-portal.html)
+- [GuestStay Kiosk](https://martinasoles.com/work/guestline-kiosk.html)
+- [BeInCrypto rebrand](https://martinasoles.com/work/beincrypto-rebrand.html)
+- [Augmented Culture](https://martinasoles.com/work/augmented-culture.html)
+
+## Articles
+- [UX writing: a real example](https://martinasoles.com/blog/ux-writing-examples/)
+- [How to design an app from scratch](https://martinasoles.com/blog/how-to-design-an-app-from-scratch/)
+- [White-label design systems](https://martinasoles.com/blog/white-label-design-systems/)
+- [UX audit to increase conversion](https://martinasoles.com/blog/ux-audit-increase-conversion/)
+- [Designing and building apps with AI](https://martinasoles.com/blog/designing-and-building-apps-with-ai/)
+- [Accessibility in websites and apps](https://martinasoles.com/blog/accessibility-websites-and-apps/)
+
+## Other languages
+- Spanish: https://martinasoles.com/es/
+- Catalan: https://martinasoles.com/ca/
