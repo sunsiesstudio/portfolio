@@ -694,3 +694,11 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 }
 .service-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 40px; }
 @media (max-width: 760px) { .site-top .nav .right { gap: 16px; font-size: 15px; } }
+.services { grid-template-columns: repeat(3, 1fr); }
+.service { display: flex; flex-direction: column; }
+.service p:not(.num) { flex: 1; }
+.svc-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 20px; font-size: 15px; font-weight: 500; color: var(--ink); text-decoration: none; }
+.svc-link:hover { color: var(--orange); }
+#services .section-head .sub { max-width: 560px; margin: 16px auto 0; }
+@media (max-width: 1000px) { .services { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .services { grid-template-columns: 1fr; } }
