@@ -702,3 +702,4 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 #services .section-head .sub { max-width: 560px; margin: 16px auto 0; }
 @media (max-width: 1000px) { .services { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 760px) { .services { grid-template-columns: 1fr; } }
+.card-stat .n { white-space: nowrap; }
