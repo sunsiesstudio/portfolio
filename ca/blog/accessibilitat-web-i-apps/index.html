@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibilitat web i en apps: per on començar | Martina Solés</title>
+<meta name="description" content="Per on començar amb l&#x27;accessibilitat al teu web o app: què demana l&#x27;European Accessibility Act, els errors més comuns i com la vaig dissenyar en un quiosc d&#x27;hotel.">
+<link rel="canonical" href="https://martinasoles.com/ca/blog/accessibilitat-web-i-apps/">
+<link rel="alternate" hreflang="es" href="https://martinasoles.com/es/blog/accesibilidad-web-y-apps/">
+<link rel="alternate" hreflang="en" href="https://martinasoles.com/blog/accessibility-websites-and-apps/">
+<link rel="alternate" hreflang="ca" href="https://martinasoles.com/ca/blog/accessibilitat-web-i-apps/">
+<link rel="alternate" hreflang="x-default" href="https://martinasoles.com/blog/accessibility-websites-and-apps/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Accessibilitat web i en apps: per on començar | Martina Solés">
+<meta property="og:description" content="Per on començar amb l&#x27;accessibilitat al teu web o app: què demana l&#x27;European Accessibility Act, els errors més comuns i com la vaig dissenyar en un quiosc d&#x27;hotel.">
+<meta property="og:url" content="https://martinasoles.com/ca/blog/accessibilitat-web-i-apps/">
+<meta property="og:image" content="https://martinasoles.com/images/kiosk/06.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Accessibilitat en webs i apps: per on començar (i per què ja no és opcional)", "description": "Per on començar amb l'accessibilitat al teu web o app: què demana l'European Accessibility Act, els errors més comuns i com la vaig dissenyar en un quiosc d'hotel.", "inLanguage": "ca", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "image": "https://martinasoles.com/images/kiosk/06.png", "mainEntityOfPage": "https://martinasoles.com/ca/blog/accessibilitat-web-i-apps/", "author": {"@type": "Person", "name": "Martina Solés", "jobTitle": "Senior Product Designer", "url": "https://martinasoles.com/", "sameAs": ["https://www.linkedin.com/in/martinasoles/"]}, "publisher": {"@type": "Person", "name": "Martina Solés", "jobTitle": "Senior Product Designer", "url": "https://martinasoles.com/", "sameAs": ["https://www.linkedin.com/in/martinasoles/"]}, "keywords": "Accessibilitat, UX/UI, WCAG"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Martina Solés", "item": "https://martinasoles.com/ca/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://martinasoles.com/ca/blog/"}, {"@type": "ListItem", "position": 3, "name": "Accessibilitat en webs i apps: per on començar (i per què ja no és opcional)", "item": "https://martinasoles.com/ca/blog/accessibilitat-web-i-apps/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<meta name="theme-color" content="#f8f6f3">
+<link rel="stylesheet" href="../../../css/style.css?v=20261208e">
+</head>
+<body>
+<div class="wrap site-top">
+<nav class="nav">
+  <a class="logo" href="../../../ca/index.html">Martina Solés</a>
+  <div class="right"><a href="../../../ca/index.html#services">Serveis</a><a href="../../../ca/blog/" aria-current="page">Blog</a><a class="nav-cta" href="../../../ca/index.html#contact">Contacte</a></div>
+</nav>
+</div>
+<main>
+<div class="wrap">
+<article class="post">
+<header class="cs-head post-head">
+  <p class="label"><a href="../">Blog</a> · 8 de desembre de 2026 · 3 min de lectura</p>
+  <h1 class="display">Accessibilitat en webs i apps: per on començar (i per què ja no és opcional)</h1>
+  <p class="sub">El que he après dissenyant per a pantalles tàctils a recepcions d&#x27;hotel, webs i apps mòbils. Una guia pràctica per començar sense angoixar-te.</p>
+  <div class="tags"><span class="tag">Accessibilitat</span><span class="tag">UX/UI</span><span class="tag">WCAG</span></div>
+  <div class="cs-hero"><div class="frame"><img src="../../../images/kiosk/06.png" alt="Quiosc de check-in amb zones tàctils grans i alt contrast" width="1600" height="1000"></div></div>
+</header>
+<div class="post-body">
+<p class="byline">Per Martina Solés</p>
+<p>L'accessibilitat sol quedar per al final, com una cosa que "ja revisarem". Però dissenyar perquè tothom pugui fer servir el teu producte no és un extra: sol fer-lo millor per a tothom.</p>
+<h2 class="h2">Per què ja no és opcional</h2>
+<p>Des del 28 de juny de 2025 s'aplica a la UE l'European Accessibility Act. A Espanya s'aplica a través de la Llei 11/2023. Afecta molts productes i serveis digitals per a consumidors, com el comerç electrònic, la banca, el transport o els terminals d'autoservei, incloses les seves webs i apps.</p>
+<p>No soc advocada, així que si el teu producte és en un d'aquests sectors, et recomano confirmar amb algú legal què t'aplica. El que sí que et puc explicar és com es dissenya perquè sigui accessible.</p>
+<h2 class="h2">Un cas real: un quiosc a la recepció d'un hotel</h2>
+<p>A Guestline vaig redissenyar un quiosc de check-in que es fa servir dret, amb pressa, de vegades amb maletes i de vegades sense ulleres. L'auditoria va mostrar problemes molt físics: els quioscos eren massa alts i el teclat en pantalla ocupava un terç de la pantalla.</p>
+<p>L'accessibilitat va ser un dels quatre principis del redisseny:</p>
+<ul class="list"><li><strong>Zones tàctils grans</strong>, fàcils de tocar sense apuntar.</li><li><strong>Alt contrast</strong> i tipografia que compleix WCAG.</li><li><strong>Menys càrrega cognitiva</strong>: dades ja omplertes, indicadors de progrés i llenguatge clar.</li><li><strong>Menys passos</strong>: el check-in va passar de 8 a 10 pantalles fragmentades a 4 passos.</li></ul>
+<p>El check-in va ser un 35% més ràpid i l'ús de l'autoservei es va duplicar fins al 50%. El que ajuda qui té una discapacitat ajuda també qui arriba cansat d'un vol.</p>
+<h2 class="h2">Els errors més comuns (i fàcils d'arreglar)</h2>
+<ul class="list"><li><strong>Poc contrast</strong>, sobretot en textos grisos clars i botons desactivats.</li><li><strong>Botons i icones sense text</strong>, que un lector de pantalla no sap llegir.</li><li><strong>Formularis sense etiquetes visibles</strong>, només amb el text d'exemple dins del camp.</li><li><strong>Errors que només s'indiquen amb color vermell</strong>, sense un missatge que digui què passa.</li><li><strong>Zones tàctils diminutes</strong> al mòbil.</li><li><strong>No es pot navegar amb teclat</strong>, o no es veu on és el focus.</li><li><strong>Animacions que no es poden reduir</strong>, que maregen algunes persones.</li></ul>
+<h2 class="h2">Per on començar</h2>
+<ol class="steps"><li><strong>Revisa primer els fluxos clau.</strong> Registre, compra, reserva o contacte. No cal arreglar-ho tot alhora.</li><li><strong>Prova amb teclat i amb lector de pantalla.</strong> VoiceOver a l'iPhone o al Mac i TalkBack a Android, durant deu minuts, ensenyen moltíssim.</li><li><strong>Posa l'accessibilitat al sistema de disseny.</strong> Si els colors, les mides i els components ja compleixen, cada pantalla nova neix accessible.</li><li><strong>Escriu clar.</strong> Botons que diuen el que fan i errors que expliquen com arreglar-los.</li><li><strong>Prova-ho amb persones reals</strong>, incloses persones amb discapacitat si pots.</li></ol>
+<h2 class="h2">En què et puc ajudar</h2>
+<ul class="list"><li>Revisar l'accessibilitat del teu web o app i prioritzar què arreglar primer.</li><li>Redissenyar els fluxos clau perquè siguin accessibles i més fàcils per a tothom.</li><li>Incloure l'accessibilitat al teu sistema de disseny, perquè no depengui de revisar cada pantalla.</li></ul>
+</div>
+<aside class="post-cta">
+  <h2 class="display">En parlem?</h2>
+  <p>Treballo en remot. Estic oberta a projectes freelance i a feines en empresa, també a mitja jornada. Explica'm en què estàs treballant.</p>
+  <div class="contact-links">
+    <a class="c-btn primary" href="mailto:martinasoles@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>martinasoles@gmail.com</span></a>
+    <a class="c-btn" href="https://www.linkedin.com/in/martinasoles/" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <a class="c-btn" href="../../../ca/index.html#work"><span>Veure projectes</span></a>
+  </div>
+</aside>
+<nav class="post-more" aria-label="Més articles">
+  <p class="label">Més articles</p>
+  <ul><li><a href="../ux-writing-exemples/">UX writing: com un canvi de text va fer que els hostes deixessin de repetir el check-in<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../com-dissenyar-una-app-des-de-zero/">Com dissenyar una app des de zero: el procés que vaig seguir amb Primeros Alimentos<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../sistemes-de-disseny-white-label/">Sistemes de disseny white-label: un producte que cada client sent com a seu<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../auditoria-ux-augmentar-conversio/">Auditoria UX: com vam trobar per què marxaven els usuaris d&#x27;un motor de reserves<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../dissenyar-i-programar-apps-amb-ia/">Dissenyar i programar apps amb IA sent dissenyadora: el que m&#x27;ha funcionat<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul>
+</nav>
+</article>
+</div>
+</main>
+<footer><p>Martina Solés · Senior Product Designer · Barcelona</p><div class="lang"><a href="../../../blog/accessibility-websites-and-apps/" hreflang="en">EN</a><a href="../../../es/blog/accesibilidad-web-y-apps/" hreflang="es">ES</a><a href="../../../ca/blog/accessibilitat-web-i-apps/" hreflang="ca" class="on">CA</a></div></footer>
+</body>
+</html>

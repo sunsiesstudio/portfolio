@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Com dissenyar una app des de zero, pas a pas | Martina Solés</title>
+<meta name="description" content="El procés real per dissenyar una app des de zero: de la pregunta inicial als tests amb usuaris i l&#x27;App Store, amb l&#x27;exemple de Primeros Alimentos.">
+<link rel="canonical" href="https://martinasoles.com/ca/blog/com-dissenyar-una-app-des-de-zero/">
+<link rel="alternate" hreflang="es" href="https://martinasoles.com/es/blog/como-disenar-una-app-desde-cero/">
+<link rel="alternate" hreflang="en" href="https://martinasoles.com/blog/how-to-design-an-app-from-scratch/">
+<link rel="alternate" hreflang="ca" href="https://martinasoles.com/ca/blog/com-dissenyar-una-app-des-de-zero/">
+<link rel="alternate" hreflang="x-default" href="https://martinasoles.com/blog/how-to-design-an-app-from-scratch/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Com dissenyar una app des de zero, pas a pas | Martina Solés">
+<meta property="og:description" content="El procés real per dissenyar una app des de zero: de la pregunta inicial als tests amb usuaris i l&#x27;App Store, amb l&#x27;exemple de Primeros Alimentos.">
+<meta property="og:url" content="https://martinasoles.com/ca/blog/com-dissenyar-una-app-des-de-zero/">
+<meta property="og:image" content="https://martinasoles.com/images/blw/cover-ca.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Com dissenyar una app des de zero: el procés que vaig seguir amb Primeros Alimentos", "description": "El procés real per dissenyar una app des de zero: de la pregunta inicial als tests amb usuaris i l'App Store, amb l'exemple de Primeros Alimentos.", "inLanguage": "ca", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "image": "https://martinasoles.com/images/blw/cover-ca.jpg", "mainEntityOfPage": "https://martinasoles.com/ca/blog/com-dissenyar-una-app-des-de-zero/", "author": {"@type": "Person", "name": "Martina Solés", "jobTitle": "Senior Product Designer", "url": "https://martinasoles.com/", "sameAs": ["https://www.linkedin.com/in/martinasoles/"]}, "publisher": {"@type": "Person", "name": "Martina Solés", "jobTitle": "Senior Product Designer", "url": "https://martinasoles.com/", "sameAs": ["https://www.linkedin.com/in/martinasoles/"]}, "keywords": "Apps, Disseny de producte, De 0 a 1"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Martina Solés", "item": "https://martinasoles.com/ca/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://martinasoles.com/ca/blog/"}, {"@type": "ListItem", "position": 3, "name": "Com dissenyar una app des de zero: el procés que vaig seguir amb Primeros Alimentos", "item": "https://martinasoles.com/ca/blog/com-dissenyar-una-app-des-de-zero/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<meta name="theme-color" content="#f8f6f3">
+<link rel="stylesheet" href="../../../css/style.css?v=20261208e">
+</head>
+<body>
+<div class="wrap site-top">
+<nav class="nav">
+  <a class="logo" href="../../../ca/index.html">Martina Solés</a>
+  <div class="right"><a href="../../../ca/index.html#services">Serveis</a><a href="../../../ca/blog/" aria-current="page">Blog</a><a class="nav-cta" href="../../../ca/index.html#contact">Contacte</a></div>
+</nav>
+</div>
+<main>
+<div class="wrap">
+<article class="post">
+<header class="cs-head post-head">
+  <p class="label"><a href="../">Blog</a> · 8 de desembre de 2026 · 3 min de lectura</p>
+  <h1 class="display">Com dissenyar una app des de zero: el procés que vaig seguir amb Primeros Alimentos</h1>
+  <p class="sub">D&#x27;una pregunta que em feia cada dia a una app publicada a l&#x27;App Store. Els passos que vaig seguir, què va funcionar i què faria diferent.</p>
+  <div class="tags"><span class="tag">Apps</span><span class="tag">Disseny de producte</span><span class="tag">De 0 a 1</span></div>
+  <div class="cs-hero"><div class="frame"><img src="../../../images/blw/cover-ca.jpg" alt="App Primeros Alimentos, dissenyada i desenvolupada per Martina Solés" width="1600" height="1000"></div></div>
+</header>
+<div class="post-body">
+<p class="byline">Per Martina Solés</p>
+<p>Quan el meu fill va començar a menjar, vaig provar les apps més conegudes d'alimentació complementària. Eren molt bones enciclopèdies d'aliments, però no responien la pregunta que em feia cada dia: què li dono aquesta setmana? Així va néixer Primeros Alimentos, una app que vaig dissenyar i desenvolupar jo sola per a iOS, Android i web.</p>
+<p>Aquest és el procés que vaig seguir. Serveix per a gairebé qualsevol app, també si no la programaràs tu.</p>
+<h2 class="h2">1. Comença per una pregunta, no per una llista de funcionalitats</h2>
+<p>L'error més comú és començar amb "l'app tindrà receptes, un calendari, un xat...". Millor comença amb la pregunta concreta que té el teu usuari. La meva era "què li dono aquesta setmana?". Tot el que no ajudava a respondre-la anava a una llista de "potser més endavant".</p>
+<h2 class="h2">2. Parla amb qui la farà servir</h2>
+<p>En el meu cas jo era usuària, però això no n'hi ha prou. Parlant amb altres famílies es repetien les mateixes necessitats:</p>
+<ul class="list"><li><strong>Un pla, no una biblioteca.</strong> Saben que han d'anar introduint aliments; el que necessiten és que algú ho planifiqui amb elles.</li><li><strong>Memòria.</strong> Què ha provat el nadó, com se li va donar i com va anar.</li><li><strong>Al·lèrgens amb calma.</strong> Passos clars sobre què introduir i què fer si hi ha una reacció.</li><li><strong>El seu propi ritme.</strong> Unes famílies van amb purés, altres amb BLW i la majoria barregen.</li></ul>
+<h2 class="h2">3. Defineix el nucli i retalla</h2>
+<p>Amb això van quedar tres peces centrals: un menú setmanal adaptat a l'edat i a com menja la família, un registre d'aliments d'un toc i un seguiment d'al·lèrgens un a un. Tota la resta (receptes, llista de la compra, resum per al pediatre) gira al voltant d'aquestes tres.</p>
+<h2 class="h2">4. Dissenya el flux abans que les pantalles boniques</h2>
+<p>Abans de pensar en colors, vaig dibuixar el recorregut: obro l'app, veig què toca avui, apunto el que ha provat i l'app ajusta el menú. Si aquest flux no és ràpid amb un nadó en braços, tant és com de bonica sigui la interfície.</p>
+<h2 class="h2">5. Prova aviat i amb gent real</h2>
+<p>Vaig fer un test de 2 setmanes amb 12 mares a iPhone i Android. Em va ensenyar on ajuda de veritat l'app: els primers mesos, quan tot és nou. Vaig publicar 94 versions d'iOS, gairebé totes a partir d'aquest feedback. Provar amb usuaris no és un pas del final, és el que va donant forma al producte.</p>
+<h2 class="h2">6. Llança en petit</h2>
+<p>L'app està publicada a l'App Store i al web, i Android ha passat per la revisió de Google Play. No cal un gran llançament per aprendre. Una versió petita en mans de gent real ensenya més que mesos de pantalles a Figma.</p>
+<h2 class="h2">Què faria diferent</h2>
+<p>Amb les eines d'ara, construir una app ja no és el més difícil. El difícil és que la gent la trobi i la continuï fent servir. Si comencés avui, pensaria en com arribar als primers usuaris des del primer dia, alhora que dissenyo, i no després.</p>
+<h2 class="h2">En què et puc ajudar</h2>
+<p>Si tens una idea d'app, et puc acompanyar en la part que necessitis:</p>
+<ul class="list"><li>Validar la idea amb usuaris abans de construir res.</li><li>Definir el nucli del producte i els fluxos principals.</li><li>Dissenyar la interfície i un sistema de disseny que puguis continuar fent servir.</li><li>Prototipar o desenvolupar una primera versió funcional per a iOS, Android o web.</li></ul>
+</div>
+<aside class="post-cta">
+  <h2 class="display">En parlem?</h2>
+  <p>Treballo en remot. Estic oberta a projectes freelance i a feines en empresa, també a mitja jornada. Explica'm en què estàs treballant.</p>
+  <div class="contact-links">
+    <a class="c-btn primary" href="mailto:martinasoles@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>martinasoles@gmail.com</span></a>
+    <a class="c-btn" href="https://www.linkedin.com/in/martinasoles/" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <a class="c-btn" href="../../../ca/index.html#work"><span>Veure projectes</span></a>
+  </div>
+</aside>
+<nav class="post-more" aria-label="Més articles">
+  <p class="label">Més articles</p>
+  <ul><li><a href="../ux-writing-exemples/">UX writing: com un canvi de text va fer que els hostes deixessin de repetir el check-in<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../sistemes-de-disseny-white-label/">Sistemes de disseny white-label: un producte que cada client sent com a seu<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../auditoria-ux-augmentar-conversio/">Auditoria UX: com vam trobar per què marxaven els usuaris d&#x27;un motor de reserves<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../dissenyar-i-programar-apps-amb-ia/">Dissenyar i programar apps amb IA sent dissenyadora: el que m&#x27;ha funcionat<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="../accessibilitat-web-i-apps/">Accessibilitat en webs i apps: per on començar (i per què ja no és opcional)<span class="arr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul>
+</nav>
+</article>
+</div>
+</main>
+<footer><p>Martina Solés · Senior Product Designer · Barcelona</p><div class="lang"><a href="../../../blog/how-to-design-an-app-from-scratch/" hreflang="en">EN</a><a href="../../../es/blog/como-disenar-una-app-desde-cero/" hreflang="es">ES</a><a href="../../../ca/blog/com-dissenyar-una-app-des-de-zero/" hreflang="ca" class="on">CA</a></div></footer>
+</body>
+</html>
