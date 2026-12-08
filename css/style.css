@@ -692,3 +692,5 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
   .post-cta { padding: 48px 22px; margin-top: 80px; }
   .post-more { margin: 72px auto 80px; }
 }
+.service-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 40px; }
+@media (max-width: 760px) { .site-top .nav .right { gap: 16px; font-size: 15px; } }
