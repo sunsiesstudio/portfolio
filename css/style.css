@@ -762,3 +762,5 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 .faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
 .faq-item p { padding: 0 40px 24px 0; color: var(--muted); line-height: 1.6; }
 @media (max-width: 760px) { .faq-item summary { font-size: 16px; } }
+.service h3 a { color: inherit; text-decoration: none; }
+.service h3 a:hover { color: var(--orange); }
