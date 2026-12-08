@@ -33,6 +33,12 @@
 - [Designing and building apps with AI](https://martinasoles.com/blog/designing-and-building-apps-with-ai/)
 - [Accessibility in websites and apps](https://martinasoles.com/blog/accessibility-websites-and-apps/)
 
+## Press and mentions
+- [El País: Article on The End of Emotional Privacy, 2019](https://elpais.com/ccaa/2019/02/15/catalunya/1550248908_559124.html)
+- [Global Grad Show · Prototypes for Humanity: Selected project, Dubai 2018](https://www.prototypesforhumanity.com/project/the-end-of-emotional-privacy/)
+- [IAAC Blog: The End of Emotional Privacy](https://iaacblog.com/?p=64409)
+- Master's thesis "The End of Emotional Privacy" (IAAC, 2018) exhibited at the Design Museum Barcelona and Global Grad Show Dubai, covered by El País and TV3.
+
 ## Other languages
 - Spanish: https://martinasoles.com/es/
 - Catalan: https://martinasoles.com/ca/
