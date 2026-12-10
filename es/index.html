@@ -40,6 +40,8 @@
 <section id="work">
 <div class="wrap">
   <div class="section-head"><h2 class="h2">Proyectos destacados</h2></div>
+  <div class="skill-filter" data-skill-filter role="group" aria-label="Filtrar por habilidad"><button type="button" data-skill="all" aria-pressed="true">Todo</button><button type="button" data-skill="ux" aria-pressed="false">UX/UI</button><button type="button" data-skill="product" aria-pressed="false">Producto</button><button type="button" data-skill="threed" aria-pressed="false">Three.js y 3D</button><button type="button" data-skill="ar" aria-pressed="false">AR</button><button type="button" data-skill="code" aria-pressed="false">Código creativo</button><button type="button" data-skill="data" aria-pressed="false">Datos</button><button type="button" data-skill="brand" aria-pressed="false">Marca</button></div>
+  <p class="skill-empty" data-skill-empty hidden>No hay casos destacados con esta habilidad. Mira los experimentos de abajo.</p>
   <div class="work-grid">
 <a class="card feature" href="work/primeros-alimentos.html">
   <div class="media"><div class="frame" data-label="Pantallas de la app Primeros Alimentos"><img src="../images/blw/cover-es.jpg?v=5" alt="Pantallas de la app Primeros Alimentos" loading="lazy" onerror="this.parentElement.classList.add('missing')"></div></div>
@@ -363,5 +365,6 @@
 </section>
 </main>
 <footer><p>Martina Solés · Senior Product Designer · Barcelona</p><div class="lang"><a href="../index.html" hreflang="en">EN</a><a href="../es/index.html" hreflang="es" class="on">ES</a><a href="../ca/index.html" hreflang="ca">CA</a></div></footer>
+<script src="../js/filter.js" defer></script>
 </body>
 </html>
