@@ -17,7 +17,7 @@
   var items = Array.prototype.slice.call(document.querySelectorAll('#archive .arch-item'));
   items.forEach(function (el) {
     var s = {};
-    el.querySelectorAll('.tag').forEach(function (t) { (lookup[t.textContent.trim().toLowerCase()] || []).forEach(function (k) { s[k] = 1; }); });
+    el.querySelectorAll('.tag').forEach(function (t) { var ks = lookup[t.textContent.trim().toLowerCase()] || []; ks.forEach(function (k) { s[k] = 1; }); t.setAttribute('data-k', ks[0] || 'other'); });
     el._skills = s;
   });
   var chips = Array.prototype.slice.call(bar.querySelectorAll('button[data-skill]'));

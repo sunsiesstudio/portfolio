@@ -784,3 +784,15 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 #work.only-archive + #archive { padding-top: 24px; }
 #work.only-archive .section-head { display: none; }
 #archive .skill-filter { margin: 0 auto 32px; }
+
+/* Archive tags: small coloured labels, so they don't read as filter buttons */
+#archive .arch-body .tags { gap: 6px; }
+#archive .arch-body .tag { border: 0; border-radius: 6px; padding: 3px 9px; font-size: 13px; font-weight: 500; line-height: 1.5; background: #ece9e3; color: #4a4744; }
+#archive .arch-body .tag[data-k="ux"] { background: #dde7ff; color: #233f8f; }
+#archive .arch-body .tag[data-k="product"] { background: #e1f3d6; color: #2f5f1c; }
+#archive .arch-body .tag[data-k="threed"] { background: #ffe4c2; color: #8a4600; }
+#archive .arch-body .tag[data-k="ar"] { background: #f1dcff; color: #6b2b8c; }
+#archive .arch-body .tag[data-k="code"] { background: #d5f2ec; color: #155f55; }
+#archive .arch-body .tag[data-k="brand"] { background: #ffdde3; color: #8c2140; }
+#archive .arch-body .tag[data-k="data"] { background: #fff1b3; color: #6a5200; }
+#archive .arch-body .tag[data-k="spec"] { background: #e9e4f7; color: #4b3d7a; }
