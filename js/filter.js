@@ -1,4 +1,4 @@
-// Skill filter: chips above Selected work filter both the case studies and the archive by their tags.
+// Skill filter: chips in Earlier work & experiments filter the archive by its tags.
 (function () {
   var bar = document.querySelector('[data-skill-filter]');
   if (!bar) return;
@@ -14,7 +14,7 @@
   };
   var lookup = {};
   Object.keys(MAP).forEach(function (k) { MAP[k].forEach(function (t) { (lookup[t] = lookup[t] || []).push(k); }); });
-  var items = Array.prototype.slice.call(document.querySelectorAll('#work .card, #archive .arch-item'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#archive .arch-item'));
   items.forEach(function (el) {
     var s = {};
     el.querySelectorAll('.tag').forEach(function (t) { (lookup[t.textContent.trim().toLowerCase()] || []).forEach(function (k) { s[k] = 1; }); });
@@ -28,20 +28,8 @@
     var c = document.createElement('span'); c.className = 'n'; c.textContent = n; b.appendChild(c);
     b.addEventListener('click', function () { apply(k); });
   });
-  var empty = document.querySelector('[data-skill-empty]');
-  var archHead = document.querySelector('#archive .section-head');
   function apply(k) {
     chips.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-skill') === k ? 'true' : 'false'); });
-    var workShown = 0, archShown = 0;
-    items.forEach(function (el) {
-      var on = k === 'all' || !!el._skills[k];
-      el.hidden = !on;
-      if (on) { if (el.classList.contains('arch-item')) archShown++; else workShown++; }
-    });
-    if (empty) empty.hidden = true;
-    var work = document.getElementById('work');
-    if (work) work.classList.toggle('only-archive', workShown === 0);
-    var grid = document.querySelector('#work .work-grid'); if (grid) grid.hidden = workShown === 0;
-    var arch = document.getElementById('archive'); if (arch) arch.hidden = archShown === 0;
+    items.forEach(function (el) { el.hidden = !(k === 'all' || !!el._skills[k]); });
   }
 })();

@@ -783,3 +783,4 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 #work.only-archive .skill-filter { margin-bottom: 0; }
 #work.only-archive + #archive { padding-top: 24px; }
 #work.only-archive .section-head { display: none; }
+#archive .skill-filter { margin: 0 auto 32px; }
