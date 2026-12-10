@@ -779,3 +779,7 @@ section[id], [id="contact"] { scroll-margin-top: 72px; }
 .skill-empty { text-align: center; color: var(--ink); opacity: .7; margin: 0 0 24px; }
 @media (max-width: 600px) { .skill-filter { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; margin: -8px -16px 32px; padding: 0 16px 4px; scrollbar-width: none; } .skill-filter button { flex: none; } }
 #work .card[hidden], #archive .arch-item[hidden], #work .work-grid[hidden], #archive[hidden] { display: none !important; }
+#work.only-archive { padding-bottom: 0; }
+#work.only-archive .skill-filter { margin-bottom: 0; }
+#work.only-archive + #archive { padding-top: 24px; }
+#work.only-archive .section-head { display: none; }

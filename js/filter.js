@@ -38,7 +38,9 @@
       el.hidden = !on;
       if (on) { if (el.classList.contains('arch-item')) archShown++; else workShown++; }
     });
-    if (empty) empty.hidden = workShown > 0;
+    if (empty) empty.hidden = true;
+    var work = document.getElementById('work');
+    if (work) work.classList.toggle('only-archive', workShown === 0);
     var grid = document.querySelector('#work .work-grid'); if (grid) grid.hidden = workShown === 0;
     var arch = document.getElementById('archive'); if (arch) arch.hidden = archShown === 0;
   }
