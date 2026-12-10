@@ -7,7 +7,6 @@
 - UX audits and redesigns: find where and why users drop off, test with users, prioritise fixes.
 - Design systems, including white-label systems for several brands.
 - Website and app accessibility (WCAG reviews, screen reader testing).
-- UX for hotels and hospitality tech: booking engines, pre-check-in, self-service kiosks.
 - Working prototypes and MVPs designed and built with AI.
 
 ## Selected results
